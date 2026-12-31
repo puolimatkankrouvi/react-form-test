@@ -13,6 +13,21 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --fg: #111111;
+}
+
+:root[data-theme="dark"] {
+  --bg: #020211;
+  --fg: #eeeeee;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
 a {
   font-weight: 500;
   color: #646cff;

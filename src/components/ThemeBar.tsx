@@ -1,5 +1,5 @@
 import { use } from "react";
-import { ThemeContext } from "../App";
+import { ThemeContext } from "../themeContext";
 
 export default function ThemeBar() {
     const themeContext = use(ThemeContext);

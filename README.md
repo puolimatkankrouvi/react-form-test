@@ -3,4 +3,4 @@
 For testing React 19 features
 
 TODO:
-- [ ] Theme button to work with css and dataset theme
+- [ ] Use context directly without provider
