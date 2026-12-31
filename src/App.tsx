@@ -17,6 +17,7 @@ function App() {
   const [theme, setTheme] = useState<Theme>(defaultTheme);
   function toggleTheme() {
     setTheme(theme => theme == "dark" ? "light" : "dark");
+    document.documentElement.dataset.theme = theme == "dark" ? "light" : "dark";
   }
 
   return (
