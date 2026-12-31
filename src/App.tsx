@@ -1,17 +1,10 @@
-import { createContext, useState } from 'react'
+import { useState } from 'react'
 import './App.css'
 import HeadTags from './components/HeadTags'
 import LoginForm from './components/LoginForm'
 import ThemeBar from './components/ThemeBar'
 import { Theme } from './interfaces/theme'
-import { IThemeContextValue } from './interfaces/themeContextValue'
-
-const defaultTheme = "light";
-
-export const ThemeContext = createContext<IThemeContextValue>({
-  theme: defaultTheme,
-  toggleTheme() {},
-});
+import { defaultTheme, ThemeContext } from './themeContext'
 
 function App() {
   const [theme, setTheme] = useState<Theme>(defaultTheme);
